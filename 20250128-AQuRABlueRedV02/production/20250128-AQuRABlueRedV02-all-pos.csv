@@ -1,0 +1,47 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"BP1","230mm","Baseplate230mm",0.000000,0.000000,0.000000,top
+"C1","MOT3 Out","S&KCollimator_V1",25.990000,-4.500000,-90.000000,top
+"C2","MOT2 Out","S&KCollimator_V1",69.000000,-4.500000,-90.000000,top
+"C3","MOT1, out","S&KCollimator_V1",107.000000,-4.500000,-90.000000,top
+"C4","689nm source","S&KCollimator_V1",155.500000,-4.500000,-90.000000,top
+"C5","461nm source","S&KCollimator_V1",200.500000,-4.500000,-90.000000,top
+"D1","Monitor","Detector",200.500000,-166.500000,0.000000,top
+"D2","Monitor","Detector",155.420000,-105.000000,0.000000,top
+"M2","Mirror 3mm Polished","Mirror3mmRight",200.390000,-143.071068,135.000000,top
+"M3","Mirror 6mm","Mirror6mm",216.453597,-79.428932,-135.000000,top
+"M4","Mirror 6mm","Mirror6mm",107.000000,-191.500000,45.000000,top
+"M5","Mirror 6mm","Mirror6mm",171.500000,-191.428932,-135.000000,top
+"M7","Mirror 6mm","Mirror6mm",178.500000,-66.428932,-135.000000,top
+"M11","Dichroic Mirror 3mm Long Pass","Mirror3mmLeft",107.000000,-66.428932,45.000000,top
+"M13","Mirror 6mm","Mirror6mm",131.000000,-55.000000,-135.000000,top
+"M14","Dichroic Mirror 3mm Long Pass","Mirror3mmLeft",26.000000,-82.500000,45.000000,top
+"M15","Dichroic Mirror 3mm Long Pass","Mirror3mmLeft",69.000000,-54.988932,45.000000,top
+"M16","Mirror 6mm","Mirror6mm",88.500000,-143.071068,45.000000,top
+"M17","Mirror 6mm","Mirror6mm",88.571068,-82.500000,-135.000000,top
+"M18","Mirror 6mm","Mirror6mm",69.000000,-172.000000,45.000000,top
+"M19","Mirror 6mm","Mirror6mm",126.000000,-171.928932,-135.000000,top
+"M20","Mirror 6mm","Mirror6mm",26.000000,-148.500000,45.000000,top
+"M21","Mirror 6mm","Mirror6mm",48.500000,-148.428932,-135.000000,top
+"M22","Mirror 6mm","Mirror6mm",48.500000,-215.571068,45.000000,top
+"M23","Mirror 6mm","Mirror6mm",216.500000,-215.571068,135.000000,top
+"M25","Mirror 3mm Polished","Mirror3mmLeft",155.300000,-79.428932,45.000000,top
+"NPBS_Ref1","NPBS 70:30_temp","NPBS_Ref",155.300000,-79.428932,180.000000,top
+"NPBS_Ref2","NPBS 70:30_temp","NPBS_Ref",216.500000,-215.571068,-90.000000,top
+"PBS1","PBSCasix461nm","PBS",178.500000,-143.000000,180.000000,top
+"PBS2","PBSCasix461nm","PBS_CleaningHoriz",178.500000,-101.000000,90.000000,top
+"PBS3","PBSCasix461nm","PBS_CleaningHoriz",200.500000,-33.500000,-90.000000,top
+"PBS4","PBSCasix461nm","PBS",131.000000,-143.000000,180.000000,top
+"PBS5","PBSCasix461nm","PBS_CleaningHoriz",131.000000,-100.000000,90.000000,top
+"PBS6","PBSCasix689nm","PBS_CleaningHoriz",69.000000,-100.000000,90.000000,top
+"PBS9","PBSCasix689nm","PBS_CleaningHoriz",107.000000,-105.500000,90.000000,top
+"PBS10","PBSCasix689nm","PBS_CleaningHoriz",155.500000,-31.500000,90.000000,top
+"PBS11","PBSCasix689nm","PBS",171.500000,-215.480000,180.000000,top
+"PBS12","PBSCasix689nm","PBS",126.000000,-215.500000,180.000000,top
+"WPR1","L/2@461nm - Rotatable","WaveplateRotateable",200.500000,-97.500000,0.000000,top
+"WPR2","L/2@461nm - Rotatable","WaveplateRotateable",178.500000,-116.999999,0.000000,top
+"WPR3","L/2@461nm - Rotatable","WaveplateRotateable",159.999999,-143.000000,-90.000000,top
+"WPR4","L/2@461nm - Rotatable","WaveplateRotateable",131.000000,-117.000000,0.000000,top
+"WPR5","L/2@689nm - Rotatable","WaveplateRotateable",69.000000,-116.000000,0.000000,top
+"WPR6","L/2@689nm - Rotatable","WaveplateRotateable",150.499999,-215.500000,90.000000,top
+"WPR7","L/2@689nm - Rotatable","WaveplateRotateable",107.000000,-122.500000,0.000000,top
+"WPR8","L/2@689nm - Rotatable","WaveplateRotateable",187.000001,-215.500000,90.000000,top

@@ -1,0 +1,50 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"A1","-80 MHz, 689 nm","AOM_-80M_689nm",182.950000,-186.000000,-179.624000,top
+"AP1","~","ApertureRight",185.600000,-41.524694,-105.000000,top
+"AP2","~","ApertureRight",66.850000,-212.850000,-15.000000,top
+"BP1","230mm","Baseplate230mm",0.000000,0.000000,0.000000,top
+"C1","707nm source","S&KCollimator_V1",25.990000,-4.500000,-90.000000,top
+"C2","679nm source","S&KCollimator_V1",82.300000,-4.450000,-90.000000,top
+"C3","Optical pump out","S&KCollimator_V1",146.650000,-4.450000,-90.000000,top
+"C4","689nm source","S&KCollimator_V1",209.400000,-4.500000,-90.000000,top
+"D1","Monitor","Detector",3.200000,-85.350000,-90.000000,top
+"D2","Monitor","Detector",92.850000,-53.050000,90.000000,top
+"D3","Monitor","Detector",168.000000,-110.600000,90.000000,top
+"D4","Monitor","Detector",209.400000,-165.800000,0.000000,top
+"L1","Lens 3mm","Lens3mmNormal",182.950000,-103.650000,-90.000000,top
+"M1","Dichroic Mirror 3mm Short Pass","Mirror3mmRight",26.500000,-139.250000,-45.000000,top
+"M2","Mirror 3mm Polished","Mirror3mmRight",70.000000,-53.050000,-135.000000,top
+"M3","Mirror 6mm","Mirror6mm",107.300000,-143.950000,-45.000000,top
+"M4","Mirror 6mm","Mirror6mm",49.700000,-110.300000,-45.000000,top
+"M5","Mirror 6mm","Mirror6mmNormal",182.950000,-33.550000,-90.000000,top
+"M6","Mirror 6mm","Mirror6mm",118.200000,-33.650000,-45.000000,top
+"M8","Mirror 3mm Polished","Mirror3mmLeft",146.650000,-110.550000,135.000000,top
+"M9","Mirror 3mm Polished","Mirror3mmRight",209.400000,-143.800000,135.000000,top
+"M13","Mirror 6mm","Mirror6mm",107.300000,-195.250000,135.000000,top
+"M16","Mirror 6mm","Mirror6mm",118.100000,-170.050000,135.000000,top
+"M17","Mirror 6mm","Mirror6mm",70.050000,-139.250000,135.000000,top
+"M18","Mirror 6mm","Mirror6mm",26.500000,-170.050000,45.000000,top
+"M19","Mirror 6mm","Mirror6mm",50.050000,-215.600000,45.000000,top
+"M20","Mirror 6mm","Mirror6mm",25.990000,-53.050000,45.000000,top
+"M21","Mirror 6mm","Mirror6mm",82.300000,-85.350000,135.000000,top
+"M22","Mirror 6mm","Mirror6mm",182.950000,-215.600000,135.000000,top
+"M25","Mirror 3mm Polished","Mirror3mmLeft",26.500000,-85.350000,-45.000000,top
+"NPBS_Ref1","NPBS 70:30_temp","NPBS_Ref",107.300000,-195.250000,-90.000000,top
+"NPBS_Ref2","NPBS 70:30_temp","NPBS_Ref",70.050000,-139.250000,-90.000000,top
+"NPBS_Ref3","NPBS 70:30_temp","NPBS_Ref",182.950000,-39.200000,0.000000,top
+"NPBS_Ref4","NPBS 70:30_temp","NPBS_Ref",26.500000,-170.050000,180.000000,top
+"NPBS_Ref_Flip1","NPBS 70:30_temp","NPBS_Ref_Flipped",49.400000,-39.200000,-90.000000,top
+"NPBS_Ref_Top1","NPBS 70:30_temp","NPBS_Ref_Top",182.950000,-82.600000,-90.000000,top
+"PBS6","PBSCasix689nm","PBS_CleaningHoriz",47.850000,-53.050000,180.000000,top
+"PBS7","PBSCasix689nm","PBS",50.000000,-195.300000,90.000000,top
+"PBS9","PBSCasix689nm","PBS_CleaningHoriz",54.000000,-85.350000,180.000000,top
+"PBS10","PBSCasix689nm","CleaningCube",118.250000,-61.850000,90.000000,top
+"PBS11","PBSCasix689nm","PBS",146.650000,-33.650000,90.000000,top
+"PBS12","NPBS 50:50","PBS",49.800000,-170.050000,90.000000,top
+"S1","Shutter BOS7/10","Shutter",83.200000,-170.050000,0.000000,top
+"S2","Shutter BOS7/10","Shutter",91.500000,-110.300000,180.000000,top
+"WPR1","L/2@689nm - Rotatable","WaveplateRotateable",154.200000,-144.000000,-90.000000,top
+"WPR2","L/2@689nm - Rotatable","WaveplateRotateable",82.300000,-27.200000,0.000000,top
+"WPR3","L/2@689nm - Rotatable","WaveplateRotateable",25.990000,-27.200000,0.000000,top
+"WPR6","L/2@689nm - Rotatable","WaveplateRotateable",118.200000,-91.200000,180.000000,top
+"WPR9","L/4@689nm - Rotatable","WaveplateRotateable",182.950000,-67.400000,180.000000,top
