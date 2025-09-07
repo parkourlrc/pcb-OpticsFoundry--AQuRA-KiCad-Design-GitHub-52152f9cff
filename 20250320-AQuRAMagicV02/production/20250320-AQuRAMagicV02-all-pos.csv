@@ -1,0 +1,29 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"A1","80 MHz, 813 nm","AOM_+80M_689nm",27.600000,-163.000000,0.444000,top
+"AP1","~","ApertureRight",145.800000,-210.100000,165.000000,top
+"BP1","230mm","Baseplate230mm",0.000000,0.000000,0.000000,top
+"C1","Lattice (FO1), 60SMF-1-4-M12NIR-10","S&KCollimator_V1",51.000000,-4.500000,-90.000000,top
+"C2","813nm from Exail (FI1), 60SMF-1-4-A4.5S-02","S&KCollimator_V1",113.600000,-4.500000,-90.000000,top
+"C3","Coarse Spectroscopy, 60SMF-1-4-A4-01","S&KCollimator_V1",196.600000,-4.500000,-90.000000,top
+"CC1","PBSCasix813nm","CleaningCube",83.000000,-207.400000,0.000000,top
+"D2","Monitor","Detector",179.400000,-207.400000,90.000000,top
+"D3","Monitor","Detector",196.600000,-130.800000,0.000000,top
+"E1","EOM 180MHz 813nm","EOM_1.4GHz_689nm",157.400000,-165.800000,-90.000000,top
+"F1","Filter 3.5mm","Filter6mm-OneInch",113.600000,-52.600000,0.000000,top
+"M1","Grating","Mirror6mm",113.600000,-118.800000,78.100000,top
+"M2","Mirror 6mm","Mirror6mm",146.200000,-33.800000,-145.450000,top
+"M3","Mirror 6mm","Mirror6mm",27.600000,-207.400000,45.000000,top
+"M4","Mirror 6mm","Mirror6mm",157.400000,-73.600000,-135.000000,top
+"M5","Mirror 6mm","Mirror6mm",25.600000,-33.800000,-44.555000,top
+"M6","Mirror 3mm Polished","Mirror3mmLeft",157.400000,-207.400000,135.000000,top
+"M7","DMSP-750nm","Mirror3mmLeft",51.000000,-73.600000,45.000000,top
+"M8","Mirror 3mm Polished","Mirror3mmRight",196.600000,-109.400000,135.000000,top
+"M9","Mirror 6mm","Mirror6mm",51.000000,-109.400000,45.000000,top
+"NPBS_Ref1","NPBS 70:30_temp","NPBS_Ref",157.400000,-73.600000,0.000000,top
+"PBS1","PBSCasix813nm","PBS_CleaningHoriz",66.400000,-33.800000,180.000000,top
+"PBS2","PBSCasix698nm","PBS_Flipped",196.600000,-55.800000,90.000000,top
+"PBS3","PBSCasix813nm","PBS_CleaningHoriz",76.600000,-73.600000,180.000000,top
+"WPR1","L/2@813nm - Rotatable","WaveplateRotateable",92.400000,-33.800000,-90.000000,top
+"WPR2","L/2@698nm - Rotatable","WaveplateRotateable",196.600000,-34.200000,0.000000,top
+"WPR3","L/2@813nm - Rotatable","WaveplateRotateable",58.600000,-207.400000,90.000000,top
+"WPR4","L/2@813nm - Rotatable","WaveplateRotateable",98.200000,-73.600000,-90.000000,top

@@ -1,0 +1,33 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"A1","~","AOM_+80M_689nm",156.200000,-156.500000,-179.624000,top
+"A2","~","AOM_-80M_689nm",103.000000,-122.000000,0.376000,top
+"AP1","~","ApertureRight",52.700000,-176.474694,-105.000000,top
+"AP2","~","ApertureRight",63.500000,-58.750000,-15.000000,top
+"BP1","230mm","Baseplate230mm",0.000000,0.000000,0.000000,top
+"C1","689nm 9/2 Out, 60SMS-1-4-A4.5S-02","S&KCollimator_V4_Holder",32.500000,-4.200000,-90.000000,top
+"C2","689nm 11/2 Out, 60SMS-1-4-A4.5S-02","S&KCollimator_V4_Holder",113.000000,-4.200000,-90.000000,top
+"C3","689nm Source, 60SMS-1-4-M5-10","S&KCollimator_V4_Holder",198.000000,-4.200000,-90.000000,top
+"D1","Monitor","Detector",198.000000,-213.500000,0.000000,top
+"D2","Monitor","Detector",138.425000,-44.500000,90.000000,top
+"D3","Monitor","Detector",9.000000,-61.500000,-90.000000,top
+"E1","EOM 1.4GHz 689nm","EOM_1.4GHz_689nm",50.000000,-142.000000,90.000000,top
+"M1","Mirror 3mm Polished","Mirror3mmLeft",113.000000,-44.500000,135.000000,top
+"M2","Mirror 3mm Polished","Mirror3mmRight",198.000000,-188.000000,135.000000,top
+"M3","Mirror 6mm","Mirror6mm",156.600000,-188.000000,45.376000,top
+"M4","Mirror 6mm","Mirror6mm",175.500000,-119.000000,45.000000,top
+"M5","Mirror 6mm","Mirror6mm",175.500000,-86.500000,-135.000000,top
+"M6","Mirror 6mm","Mirror6mm",103.000000,-86.500000,-45.000000,top
+"M7","Mirror 6mm","Mirror6mm",156.200000,-61.500000,-135.000000,top
+"M8","Mirror 6mm","Mirror6mm",50.000000,-194.000000,45.000000,top
+"M9","Mirror 6mm","Mirror6mm",50.000000,-44.500000,-45.000000,top
+"M10","Mirror 3mm Polished","Mirror3mmRight",32.525000,-61.500000,45.000000,top
+"M12","Mirror 6mm","Mirror6mm",103.950000,-194.000000,135.375000,top
+"NPBS4","NPBS-70:30","PBS",104.153451,-225.001913,-90.000000,top
+"NPBSF2","NPBS-70:30-Flipped","PBS_Flipped",156.200000,-23.975000,-90.000000,top
+"NPBSF3","NPBS-70:30-Flipped","PBS_Flipped",50.975000,-24.950000,-90.000000,top
+"PBS1","PBSCasix689nm","PBS",197.975000,-119.000000,-90.000000,top
+"PBS3","PBSCasix689nm","PBS",126.000000,-86.500000,180.000000,top
+"S1","Shutter BOS7/10","Shutter",71.400000,-194.000000,180.000000,top
+"S2","Shutter BOS7/10","Shutter",84.250000,-61.500000,180.000000,top
+"WPR1","L/2@689nm - Rotatable","WaveplateRotateable",197.975000,-50.150000,0.000000,top
+"WPR2","L/2@689nm - Rotatable","WaveplateRotateable",145.500000,-86.500000,90.000000,top
